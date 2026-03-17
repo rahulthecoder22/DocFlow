@@ -1,0 +1,10 @@
+{
+  "name": "DocFlow",
+  "short_name": "DocFlow",
+  "description": "Convert & Sign — Word, PDF, merge, split, sign",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0c12",
+  "theme_color": "#e50914",
+  "orientation": "any"
+}

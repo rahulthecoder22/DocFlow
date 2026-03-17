@@ -1,0 +1,14 @@
+flask==3.0.0
+pdf2docx==0.5.8
+Pillow>=10.0.0
+PyMuPDF>=1.24.0
+werkzeug==3.0.1
+# Production server (for Render, Railway, etc.)
+gunicorn>=21.0.0
+# Chat with PDF (RAG: Claude or local Ollama)
+anthropic>=0.39.0
+openai>=1.0.0
+supabase>=2.0.0
+python-dotenv>=1.0.0
+# Optional: local embeddings (USE_LOCAL_EMBEDDINGS=1). Install with: pip install sentence-transformers
+sentence-transformers>=2.2.0

@@ -1,0 +1,24 @@
+# Gunicorn control socket (created at runtime; not a text file)
+gunicorn.ctl
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+.venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Env — never commit secrets (use Render/Railway env vars)
+.env
+.env.local
+
+# IDE / OS
+.idea/
+.DS_Store
+*.swp
+*.swo
